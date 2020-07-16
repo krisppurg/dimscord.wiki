@@ -11,3 +11,4 @@ With gateway intents this solution can be solved, but there is a possibility tha
   that way it will at least split the events to different connections.
 * There is a new feature in Nim which is called ARC and ORC,
   though it would be risky since they are knew and can potentially cause bugs. [Read more here.](https://nim-lang.org/docs/gc.html)
+* You can set your message size limit (in bytes), which prevents large messages from being added to the cache; limits included too.
