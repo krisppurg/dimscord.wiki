@@ -6,7 +6,7 @@ I highly suggest you read the README.md file,
 #### What this wiki contains:
 * Bots that are built with Dimscord (TODO)
 * How to improve some performance (+ Gateway Intents)
-* Examples
+* Examples (TODO)
 * Sharding your discord bot
 
 You can also read the [documentation](https://krisppurg.github.io/dimscord) for this library which I highly recommend you do so.
