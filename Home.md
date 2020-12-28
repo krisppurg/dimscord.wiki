@@ -4,7 +4,7 @@ I highly suggest you read the README.md file,
  as it contains some notes about the library and the other stuffs.
 
 #### What this wiki contains:
-* Bots that are built with Dimscord (TODO)
+* Bots that are built with Dimscord
 * How to improve some performance (+ Gateway Intents)
 * Examples (TODO)
 * Sharding your discord bot
